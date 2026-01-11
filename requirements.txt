@@ -55,7 +55,7 @@ python-multipart== 0.0.9
 pytz== 2024.1
 questionary== 2.0.1
 referencing== 0.35.1
-requests== 2.32.3
+requests== 2.32.4
 rpds-py== 0.20.0
 rpy2== 3.5.16
 shapely== 2.0.6
