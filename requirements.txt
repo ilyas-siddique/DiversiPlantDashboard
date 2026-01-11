@@ -18,7 +18,7 @@ fastjsonschema== 2.20.0
 fiona== 1.10.0
 folium== 0.19.4
 geopandas== 0.14.4
-h11== 0.14.0
+h11== 0.16.0
 htmltools== 0.5.3
 idna== 3.8
 ipython== 8.18.0
